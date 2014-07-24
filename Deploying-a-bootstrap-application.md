@@ -73,3 +73,14 @@ This will create a frontend\dist which looks like the below, you just need to co
 Then add the [bootstrap.conf](https://github.com/sudarshan89/bootstrap/blob/master/documentation/deployment/bootstrap.conf) into `/etc/apache2/conf-enabled`
 
 With this done we will be able to serve out our static content.
+
+Now if we just deploy jetty and then copy the war into the webapps folder, we should be ready with a fully functional application.
+
+Your webapps folder will look like the below
+
+![](https://github.com/sudarshan89/bootstrap/blob/master/documentation/images/jetty_webapps.PNG)
+
+Just remember to rename your war as ROOT as then jetty will not need you to add a context path on to it.
+
+PS
+If you are wondering about how to setup your server we have some help at hand [here](https://drive.google.com/file/d/0B10gG5ZI-9u1Q1o1REJoZ0lNQTA/edit?usp=sharing)
