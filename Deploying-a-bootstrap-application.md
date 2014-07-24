@@ -2,7 +2,7 @@ This article will run you through deploying your boot strap application.
 
 You have two modes of deployment, i will discuss them briefly below.
 
-## 1) Deploy frontend and backend as a single application
+## 1) Deploy frontend and backend as a single application-
 
 ### Pros
 * Simple deployment model, a single war file has all the artifacts for a running application
@@ -64,10 +64,12 @@ then run the below command
 
 `grunt play:prod`
 
-This will create a frontend\dist which looks like the below, you just need to copy this folder into your favorite webserver in our case it is Apache.
+This will create a frontend\dist which looks like the below, you just need to copy this folder into your 
+/var/www/bootstrap. The [bootstrap.conf]
+(https://github.com/sudarshan89/bootstrap/blob/master/documentation/deployment/bootstrap.conf) has been configured to look at this location to serve out static content
 
 ![bootstrap webserver](https://github.com/sudarshan89/bootstrap/blob/master/documentation/images/bootstrap_ws.PNG)
 
 Then add the [bootstrap.conf](https://github.com/sudarshan89/bootstrap/blob/master/documentation/deployment/bootstrap.conf) into `/etc/apache2/conf-enabled`
 
-
+With this done we will be able to serve out our static content.
