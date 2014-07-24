@@ -13,14 +13,15 @@ You have two modes of deployment, i will discuss them briefly below.
 * Will not be able to reap benefits of caching and the like which dedicated web servers like Apache can provide 
 
 ### Suggested deployment environment
-Developer testing
-prototyping
+* Developer testing
+* prototyping
 
 ## 2) Deploy frontend and backend as a separate applications
 
 ### Pros
 * All static content can be deployed on a separate webserver, this will result in better performance
 * Web servers like Apache can be configured with load balancing features to distribute traffic between multiple backend servers
+
 ### Cons
 * Complicates deployement, need to configure a webserver in addition to a application server
 
@@ -32,9 +33,35 @@ prototyping
 ## Getting bootstrap ready for deployment
 
 ### Deploying bootstrap as a single artifact suitable for developer testing and prototyping
+Open command prompt and goto 
 Goto into bootstrap\frontend
-and run
+then run the below command
 
 `grunt play:dev --force`
 
+_Note that grunt will keep running it will monitor your frontend folder for changes and hot deploy them into the backend webapp folder to give you a seamless workflow for when you are developing the application, however for releases you can just hit Ctrl+Enter and end the command._
 
+Your command prompt should look like the below
+
+![play:dev](https://github.com/sudarshan89/bootstrap/blob/master/documentation/images/play_dev.PNG)
+
+It creates and debuggable artifact from the frontend js application and puts it under bootstrap\backend\src\main\webapp 
+
+The webapp folder should like the below, the WEB-INF folder remains untouched
+
+![webapp](https://github.com/sudarshan89/bootstrap/blob/master/documentation/images/webapp.PNG)
+After this you are ready to create the war
+goto bootstrap\backend
+and run
+`mvn war:war`
+
+Once you get the war just deploy it on your favorite J2EE complaint web server like tomcat, jetty
+
+### Deploying bootstrap as separate frontend and backend applications
+
+Goto into bootstrap\frontend
+then run the below command
+
+`grunt play:prod`
+
+This will create a frontend\dist which looks like the below, you just need to copy this folder into your favourite webserver in our case it is Apache
