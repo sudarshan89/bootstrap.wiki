@@ -64,4 +64,10 @@ then run the below command
 
 `grunt play:prod`
 
-This will create a frontend\dist which looks like the below, you just need to copy this folder into your favourite webserver in our case it is Apache
+This will create a frontend\dist which looks like the below, you just need to copy this folder into your favorite webserver in our case it is Apache.
+
+![bootstrap webserver](https://github.com/sudarshan89/bootstrap/blob/master/documentation/images/bootstrap_ws.PNG)
+
+Then add the [bootstrap.conf](https://github.com/sudarshan89/bootstrap/blob/master/documentation/deployment/bootstrap.conf) into `/etc/apache2/conf-enabled`
+
+
