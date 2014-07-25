@@ -37,7 +37,7 @@ Open command prompt and goto
 Goto into bootstrap\frontend
 then run the below command
 
-`grunt play:dev --force`
+`grunt play:dev`
 
 _Note that grunt will keep running it will monitor your frontend folder for changes and hot deploy them into the backend webapp folder to give you a seamless workflow for when you are developing the application, however for releases you can just hit Ctrl+Enter and end the command._
 
