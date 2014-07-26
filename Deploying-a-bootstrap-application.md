@@ -82,5 +82,7 @@ Your webapps folder will look like the below
 
 Just remember to rename your war as ROOT as then jetty will not need you to add a context path on to it.
 
+If you have come this far it means you have a single instance of jetty and a webserver running well, However many production deployments will want some level of load balancing this is pretty easy to get going as well, have a look at this [here](https://github.com/sudarshan89/bootstrap/wiki/Load-balancing-for-the-bootstrap-application) to have it setup
+
 PS
 If you are wondering about how to setup your server we have some help at hand [here](https://drive.google.com/file/d/0B10gG5ZI-9u1Q1o1REJoZ0lNQTA/edit?usp=sharing)
