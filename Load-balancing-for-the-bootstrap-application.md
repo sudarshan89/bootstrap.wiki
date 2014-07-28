@@ -10,6 +10,6 @@ Load balancing typically involves the use of [sticky sessions](http://dev.fyicen
 * [jetty.xml](http://www.eclipse.org/jetty/documentation/current/jetty-xml-config.html) is the default configuration file for Jetty, typically located at $JETTY_HOME/etc/jetty.xml. In this file right near the bottom of the file you will have a section describing the sessionIdManager which facilitates in storing sessions
 
 
-If you choose to persist your sessions in the mysql database also include the mysql-connector-java-5.1.29.jar in the ${JETTY_HOME}/lib/ext directory
+If you choose to persist your sessions in the mysql database also include the [mysql-connector-java-5.1.29.jar](https://github.com/sudarshan89/bootstrap/blob/master/documentation/deployment/mysql-connector-java-5.1.29.jar) in the ${JETTY_HOME}/lib/ext directory
 
 Also ensure that you have atleast [these](https://github.com/sudarshan89/bootstrap/blob/master/documentation/deployment/modules.txt) modules enabled in the apache server. I kept getting this [error](http://stackoverflow.com/questions/13094825/apache-load-balance) as I did not have the lbmethod_byrequests_module enabled
