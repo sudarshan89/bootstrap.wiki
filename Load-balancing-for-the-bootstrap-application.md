@@ -7,7 +7,7 @@ Load balancing typically involves the use of [sticky sessions](http://dev.fyicen
 
 * The [jetty-web.xml](https://github.com/sudarshan89/bootstrap/blob/master/documentation/deployment/jetty-web.xml) is a Jetty configuration file that you can bundle with a specific web application. A sample configuration of how to configure it to persist sessions in the database has been shown in the linked file
 
-* [jetty.xml](http://www.eclipse.org/jetty/documentation/current/jetty-xml-config.html) is the default configuration file for Jetty, typically located at $JETTY_HOME/etc/jetty.xml. In this file right near the bottom of the file you will have a section describing the sessionIdManager which facilitates in storing sessions
+* [jetty.xml](https://github.com/sudarshan89/bootstrap/blob/master/documentation/deployment/jetty.xml) is the default configuration file for Jetty, typically located at $JETTY_HOME/etc/jetty.xml. In this file right near the bottom of the file you will have a section describing the sessionIdManager which facilitates in storing sessions
 
 
 If you choose to persist your sessions in the mysql database also include the [mysql-connector-java-5.1.29.jar](https://github.com/sudarshan89/bootstrap/blob/master/documentation/deployment/mysql-connector-java-5.1.29.jar) in the ${JETTY_HOME}/lib/ext directory
